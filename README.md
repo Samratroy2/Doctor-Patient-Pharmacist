@@ -109,7 +109,7 @@ The application will be available at the local URL displayed in your terminal.
 
 CSE Undergraduate | Full-Stack Developer
 
-- GitHub: [@Samratroy2](https://github.com/Samratroy2/Doctor-Patient-Pharmacist)
+- GitHub: [@Doctor Patient Pharmacist](https://github.com/Samratroy2/Doctor-Patient-Pharmacist)
 
 ## 📄 License
 
